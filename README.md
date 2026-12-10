@@ -27,6 +27,10 @@ cp src/environments/environment.example.ts src/environments/environment.ts
 # editar tenantId, spaClientId, apiClientId, authority y apiScope
 ```
 
+Referencia de variables del entorno en `.env.example` (sin credenciales reales, incluye el
+usuario de prueba del IDaaS). Copiar a `.env` solo si se usa un script de despliegue propio;
+Angular no lee `.env` en runtime.
+
 Variables principales:
 
 | Variable | Uso |
